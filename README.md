@@ -122,12 +122,12 @@ $signer = new \Yiisoft\Cookies\CookieSigner($key);
 $encryptor = new \Yiisoft\Cookies\CookieEncryptor($key);
 
 $cookiesSettings = [
-    'identity' => \Yiisoft\Cookies\CookieMiddleware::ENCRYPT,
-    'name_[1-9]' => \Yiisoft\Cookies\CookieMiddleware::SIGN,
-    'prefix*' => \Yiisoft\Cookies\CookieMiddleware::SIGN,
+    'identity' => \Yiisoft\Cookies\CookieProtectionMiddleware::ENCRYPT,
+    'name_[1-9]' => \Yiisoft\Cookies\CookieProtectionMiddleware::SIGN,
+    'prefix*' => \Yiisoft\Cookies\CookieProtectionMiddleware::SIGN,
 ];
 
-$middleware = new \Yiisoft\Cookies\CookieMiddleware(
+$middleware = new \Yiisoft\Cookies\CookieProtectionMiddleware(
     $logger
     $encryptor,
     $signer,
