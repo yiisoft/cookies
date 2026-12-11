@@ -128,7 +128,7 @@ $cookiesSettings = [
 ];
 
 $middleware = new \Yiisoft\Cookies\CookieProtectionMiddleware(
-    $logger
+    $logger,
     $encryptor,
     $signer,
     $cookiesSettings,
