@@ -2,6 +2,8 @@
 
 ## 1.2.5 under development
 
+- New #86: Add `CookieProtectionMiddleware` that replaces `CookieMiddleware` (@plux96)
+- Chg #86: Mark `CookieMiddleware` as deprecated, use `CookieProtectionMiddleware` instead (@plux96)
 - Enh #78: Remove unnecessary files from Composer package (@mspirkov)
 
 ## 1.2.4 December 08, 2025
