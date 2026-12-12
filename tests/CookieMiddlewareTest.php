@@ -57,6 +57,7 @@ final class CookieMiddlewareTest extends TestCase
         );
 
         $this->assertSame(['encrypted' => 'value'], $handler->cookieParams);
-        $this->assertTrue($signer->isSigned(Cookie::fromCookieString($response->getHeaderLine('set-cookie'))));
+        $signed = Cookie::fromCookieString($response->getHeaderLine('set-cookie'));
+        $this->assertSame('value', $signer->validate($signed)->getValue());
     }
 }
